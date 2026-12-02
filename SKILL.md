@@ -11,13 +11,13 @@ description: 为店务通或用户指定的通用风格绘制、微调和交付 
 
 采用圆润的实心造型和简洁叠层，常规功能主色为 `#3370FF`。单独交付时默认使用透明背景和 96 × 96 画布。
 
-- [门店批发定稿](assets/dwt/store-wholesale.svg)展示店铺主形和单纸箱角标的关系。角标应有均匀留白，纸箱宽度约为店铺的一半属于该图标的比例参考。
-- [价格反馈双气泡](assets/dwt/price-feedback.svg)展示前景主蓝配合浅蓝辅助形，以及 ¥ 符号的画法。浅蓝属于该样例的辅助色。
+- [门店批发定稿](store-wholesale.svg)展示店铺主形和单纸箱角标的关系。角标应有均匀留白，纸箱宽度约为店铺的一半属于该图标的比例参考。
+- [价格反馈双气泡](price-feedback.svg)展示前景主蓝配合浅蓝辅助形，以及 ¥ 符号的画法。浅蓝属于该样例的辅助色。
 - 两份样例保留了历史稿的配色，绘制新稿时按当前色彩规则取值。
 
 ## 通用风格
 
-采用 36 × 36 画布、2 单位描边、圆端和圆角连接、透明背景。默认态用 `#1F1F1F`，选中态用 `#3370FF`，共用几何轮廓。按实际语义选整体造型或角标。查看 [查询](assets/general/query.svg)、[提交](assets/general/submit.svg)、[审批](assets/general/approve.svg)、[驳回](assets/general/reject-return.svg)、[对比](assets/general/compare.svg)、[显示全部](assets/general/show-all.svg) 和 [规划条件](assets/general/planning-parcel.svg)。
+采用 36 × 36 画布、2 单位描边、圆端和圆角连接、透明背景。默认态用 `#1F1F1F`，选中态用 `#3370FF`，共用几何轮廓。按实际语义选整体造型或角标。查看 [查询](query.svg)、[提交](submit.svg)、[审批](approve.svg)、[驳回](reject-return.svg)、[对比](compare.svg)、[显示全部](show-all.svg) 和 [规划条件](planning-parcel.svg)。
 
 ## 色彩与交付
 
