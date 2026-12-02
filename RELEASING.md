@@ -1,7 +1,5 @@
 # 发布新版
 
-1. 在技能源码中更新 `SKILL.md`、样例或更新脚本，递增 `VERSION`（格式为 MAJOR.MINOR.PATCH）。
-2. 打包 `tc-design-iocn-dwt-<版本>.zip`。ZIP 内保留 `tc-design-iocn-dwt/` 顶层目录和内部路径，只打包技能文件。
-3. 计算 ZIP 的 SHA-256，将版本和校验值写入 `release.json` 的 `version` 和 `sha256`。
-4. 在 GitHub 的 `main` 同一次提交中发布 ZIP、清单和对应源码。仓库根目录中的 SVG 采用平铺结构，根目录 `SKILL.md` 的引用也应对应平铺路径。ZIP 内的引用应对应其内部结构。
-5. 用低版本的独立安装目录运行 `python3 update.py`，确认安装成功，然后再运行一次，确认只检查版本。
+递增技能内的 VERSION。制作包含 tc-design-iocn-dwt/ 顶层目录的 ZIP，保留 SKILL.md、VERSION、update.py 和 assets/ 下的 SVG。计算 ZIP 的 SHA-256，把 version 和 sha256 写入 release-v2.json，与同名版本 ZIP、VERSION 和根目录技能说明一同提交到 main。
+
+release.json 固定指向 1.1.1 过渡包，供旧客户端切换到新版清单。后续版本只更新 release-v2.json。空状态 SVG 随 ZIP 交付，仓库根目录中已有的小图标样例仍可直接预览。发布后从旧版安装目录运行更新，检查版本和素材。

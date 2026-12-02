@@ -12,7 +12,7 @@ from zipfile import ZipFile
 
 NAME = "tc-design-iocn-dwt"
 SOURCE = "https://raw.githubusercontent.com/Davidli9596/tc-design-iocn-dwt/main/"
-MAX_SIZE = 2_000_000
+MAX_SIZE = 8_000_000
 
 
 def version(text):
@@ -63,7 +63,7 @@ def unpack(data, stage, target_version):
 
 def update(root):
     local = version((root / "VERSION").read_text())
-    manifest = json.loads(fetch("release.json", 4096))
+    manifest = json.loads(fetch("release-v2.json", 4096))
     release = manifest["version"]
     newest = version(release)
     if newest <= local:
