@@ -1,5 +1,5 @@
 ---
-name: tc-design-iocn-dwt
+name: tc-design-icon-dwt
 description: 为工作台、默认风格或空状态风格绘制、微调和交付 SVG 功能图标。适用于工作台实心图标、默认圆角线描图标、页面空状态插画及同一功能的图标备选方案。
 ---
 

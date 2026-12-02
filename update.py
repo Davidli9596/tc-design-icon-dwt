@@ -10,8 +10,8 @@ import tempfile
 from urllib.request import urlopen
 from zipfile import ZipFile
 
-NAME = "tc-design-iocn-dwt"
-SOURCE = "https://raw.githubusercontent.com/Davidli9596/tc-design-iocn-dwt/main/"
+NAME = "tc-design-icon-dwt"
+SOURCE = "https://raw.githubusercontent.com/Davidli9596/tc-design-icon-dwt/main/"
 MAX_SIZE = 8_000_000
 
 
@@ -63,7 +63,7 @@ def unpack(data, stage, target_version):
 
 def update(root):
     local = version((root / "VERSION").read_text())
-    manifest = json.loads(fetch("release-v2.json", 4096))
+    manifest = json.loads(fetch("release-v3.json", 4096))
     release = manifest["version"]
     newest = version(release)
     if newest <= local:
