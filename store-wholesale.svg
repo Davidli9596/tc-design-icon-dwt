@@ -11,9 +11,9 @@
       <path d="m55 62.5 15 8.5 15-8.5M70 71v16M63 58l14 8v6" fill="none" stroke="black" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
     </mask>
   </defs>
-  <g fill="#0788FF">
+  <g fill="#3370FF">
     <path d="M24 10h44a6 6 0 0 1 5.8 4.5L79 34a10 10 0 0 1-17 9.2 10 10 0 0 1-16 0 10 10 0 0 1-16 0A10 10 0 0 1 13 34l5.2-19.5A6 6 0 0 1 24 10Z"/>
     <path d="M16 49a16 16 0 0 0 14-1 16 16 0 0 0 16 0 16 16 0 0 0 16 0 16 16 0 0 0 14 1v26a6 6 0 0 1-6 6H22a6 6 0 0 1-6-6Z" mask="url(#store-cutout)"/>
-    <use href="#carton-outline" stroke="#0788FF" stroke-width="1.5" stroke-linejoin="round" mask="url(#carton-detail)"/>
+    <use href="#carton-outline" stroke="#3370FF" stroke-width="1.5" stroke-linejoin="round" mask="url(#carton-detail)"/>
   </g>
 </svg>
